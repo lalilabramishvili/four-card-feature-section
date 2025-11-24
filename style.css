@@ -1,0 +1,184 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  background-color: gainsboro;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Poppins, sans-serif;
+}
+
+.big_container {
+  width: 1440px;
+  padding: 40px;
+  background-color: #fafafa;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+.header {
+  width: 540px;
+  text-align: center;
+  color: #4D4F62;
+}
+
+.header1 {
+  font-weight: 275;
+  font-size: 36px;
+  color: #4D4F62;
+}
+
+.helper {
+  font-weight: 600;
+  font-size: 36px;
+  color: #4D4F62;
+}
+
+.title{
+  font-weight: 600;
+  color: #4D4F62;
+}
+
+.text {
+  font-weight: 400;
+  font-size: 13px;
+  margin-top: 10px;
+  color: #4D4F62;
+}
+
+.container {
+  width: 1110px;
+  height: 530px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  position: relative;
+  align-items: center;
+  border-radius: 8px;
+}
+
+.top_card {
+  width: 350px;
+  min-height: 250px;
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  position: relative;
+}
+
+.top_card::before{
+  content: "";
+  width: 350px;
+  height: 4px;
+  background-color: #EA5454;
+  display: inline-block;
+  position: absolute;
+  left: 1px;
+  top: 0px;
+  border-radius: 16px;
+}
+
+.top_card:hover {
+  box-shadow: 0px 2px 12px rgba(0, 0, 0, 0.15);
+}
+
+.bottom_card {
+  width: 350px;
+  min-height: 250px;
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  position: relative;
+}
+
+.bottom_card::before{
+  content: "";
+  width: 350px;
+  height: 4px;
+  background-color: #FCAE4A;
+  display: inline-block;
+  position: absolute;
+  left: 1px;
+  top: 0px;
+  border-radius: 16px;
+}
+
+.bottom_card:hover {
+  box-shadow: 0px 2px 12px rgba(0, 0, 0, 0.15);
+}
+
+.title {
+  font-weight: 600;
+  font-size: 20px;
+}
+
+.icon {
+  width: 50px;
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+}
+
+.center_wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.left_card {
+  width: 350px;
+  height: 250px;
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  position: relative;
+}
+
+.left_card::before{
+  content: "";
+  width: 350px;
+  height: 4px;
+  background-color: #44D3D2;
+  display: inline-block;
+  position: absolute;
+  left: 1px;
+  top: 0px;
+  border-radius: 16px;
+}
+
+.left_card:hover {
+  box-shadow: 0px 2px 12px rgba(0, 0, 0, 0.15);
+}
+
+.right_card {
+  width: 350px;
+  height: 250px;
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  position: relative;
+}
+
+.right_card::before{
+  content: "";
+  width: 350px;
+  height: 4px;
+  background-color: #549EF2;
+  display: inline-block;
+  position: absolute;
+  left: 1px;
+  top: 0px;
+  border-radius: 16px;
+}
+
+.right_card:hover {
+  box-shadow: 0px 2px 12px rgba(0, 0, 0, 0.15);
+}
+
